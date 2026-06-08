@@ -1,6 +1,6 @@
 # Netto Scraper - Danish Grocery Products & Prices
 
-Scrape Netto (Salling Group), Denmark's largest discount-grocery chain. Get the full product catalog with current shelf prices, Netto+ member offers, and per-unit comparison pricing — ready for price monitoring and grocery analytics.
+Scrape **[netto.dk](https://netto.dk)** — Netto (Salling Group), Denmark's largest discount-grocery chain. Get the full product catalog with current shelf prices, Netto+ member offers, and per-unit comparison pricing — ready for price monitoring and grocery analytics.
 
 **[Netto Scraper - Danish Grocery Products & Prices on Apify →](https://apify.com/blackfalcondata/netto-scraper?fpr=1h3gvi)**
 
